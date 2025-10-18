@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chikun — Privacy Policy, Terms, and Support</title>
+  <meta name="description" content="Official Privacy Policy, Terms of Service, and Support contact for the Chikun app." />
+  <meta property="og:title" content="Chikun — Privacy Policy, Terms, and Support" />
+  <meta property="og:description" content="Official Privacy Policy, Terms of Service, and Support contact for the Chikun app." />
+  <meta property="og:type" content="website" />
+  <meta name="robots" content="index,follow" />
+  <style>
+    :root {
+      --bg: #0a0a0a; --fg: #f7f7f7; --muted: #bdbdbd; --accent: #8a2be2; --card: #121212; --border: #242424;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    a { color: #9bdcff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { padding: 32px 20px 16px; border-bottom: 1px solid var(--border); background: linear-gradient(180deg, rgba(138,43,226,0.12), rgba(10,10,10,0)); }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    .title { font-size: 28px; margin: 0 0 8px; }
+    .subtitle { margin: 0; color: var(--muted); }
+    nav { margin-top: 16px; display: flex; gap: 14px; flex-wrap: wrap; }
+    nav a { padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--card); }
+    main { padding: 24px 0 60px; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; margin: 18px 0; }
+    h2 { margin-top: 0; font-size: 22px; }
+    h3 { margin: 16px 0 8px; font-size: 18px; color: var(--fg); }
+    ul { margin: 10px 0 10px 20px; }
+    code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.95em; }
+    footer { border-top: 1px solid var(--border); color: var(--muted); padding: 24px 20px; text-align: center; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; background: #1d1d1d; border: 1px solid var(--border); color: var(--muted); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1 class="title">Chikun — Privacy Policy, Terms, and Support</h1>
+      <p class="subtitle">Last updated: <span id="lastUpdated">2025-10-18</span></p>
+      <nav aria-label="Sections">
+        <a href="#support">Support</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="#deletion">Data Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="support" aria-labelledby="support-heading">
+      <h2 id="support-heading">Support</h2>
+      <p>If you need help with Chikun, have questions about your data, or would like to report an issue, please contact us:</p>
+      <ul>
+        <li>Email: <a href="mailto:office@legendaryhustlers.com">office@legendaryhustlers.com</a></li>
+      </ul>
+      <p class="badge" aria-label="App identifier">Bundle Identifier: <span class="mono">com.chikun.app</span></p>
+    </section>
+
+    <section id="privacy" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Privacy Policy</h2>
+      <p>Chikun is a retro pixel farming and mini‑game app. We respect your privacy and collect only the minimum information needed to provide core functionality. This page explains what data we collect, how we use it, and your choices.</p>
+
+      <h3>Information We Collect</h3>
+      <ul>
+        <li><strong>Account Information (Firebase Authentication)</strong>: email address and password (hashed by Firebase). Used to create and authenticate your account.</li>
+        <li><strong>Profile Data (Firestore)</strong>:
+          <span class="mono">users/{uid}</span> document fields we may store:
+          <ul>
+            <li><span class="mono">uid</span>, <span class="mono">email</span>, <span class="mono">displayName</span>, <span class="mono">bio</span>, <span class="mono">photoURL</span>, <span class="mono">createdAt</span>, <span class="mono">updatedAt</span></li>
+          </ul>
+        </li>
+        <li><strong>Images (Firebase Storage)</strong>: optional profile image stored at <span class="mono">userContent/{uid}/profile.jpg</span> (or .png) when you upload one.</li>
+        <li><strong>Device/Diagnostic Data</strong>: basic diagnostics and crash logs may be collected by the underlying platforms and services to keep the app reliable. We do not sell your data.</li>
+      </ul>
+
+      <h3>How We Use Your Information</h3>
+      <ul>
+        <li>Authenticate you and maintain a secure session (persistent sign‑in).</li>
+        <li>Display and sync your profile across sessions and devices.</li>
+        <li>Operate core gameplay features and store your progress where applicable.</li>
+        <li>Maintain app security, prevent abuse, and improve reliability and performance.</li>
+      </ul>
+
+      <h3>Sharing and Disclosure</h3>
+      <ul>
+        <li>We do <strong>not</strong> sell your personal information.</li>
+        <li>We use trusted service providers only to operate the app (e.g., Google Firebase for Authentication, Firestore, and Storage).</li>
+        <li>We may disclose information if required by law or to protect rights, safety, and security.</li>
+      </ul>
+
+      <h3>Data Retention</h3>
+      <p>We retain your account and profile data for as long as your account remains active. If you request deletion, we will delete or anonymize personal data within a reasonable timeframe, subject to legal obligations.</p>
+
+      <h3>Your Choices & Rights</h3>
+      <ul>
+        <li><strong>Access/Update</strong>: You may view and update your profile in‑app where available.</li>
+        <li><strong>Deletion</strong>: See <a href="#deletion">Data Deletion</a> below to request account and data deletion.</li>
+        <li><strong>Email Verification</strong>: We require verified email for access to certain features for safety and security.</li>
+      </ul>
+
+      <h3>Children’s Privacy</h3>
+      <p>Chikun is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us information, contact us at <a href="mailto:office@legendaryhustlers.com">office@legendaryhustlers.com</a> and we will take appropriate action.</p>
+
+      <h3>International Users</h3>
+      <p>Your information may be processed and stored in the United States or other countries where our service providers operate. By using the app, you consent to such transfers in accordance with applicable law.</p>
+
+      <h3>Changes to this Policy</h3>
+      <p>We may update this Privacy Policy from time to time. We will update the “Last updated” date at the top of this page and may provide additional notice in‑app where appropriate.</p>
+    </section>
+
+    <section id="terms" aria-labelledby="terms-heading">
+      <h2 id="terms-heading">Terms of Service</h2>
+      <p>By using Chikun, you agree to these Terms. If you do not agree, do not use the app.</p>
+
+      <h3>License</h3>
+      <p>We grant you a personal, non‑transferable, revocable license to use the app for your own entertainment and non‑commercial purposes, subject to these Terms and applicable store policies.</p>
+
+      <h3>Acceptable Use</h3>
+      <ul>
+        <li>No cheating, exploiting, or interfering with other users’ enjoyment.</li>
+        <li>No infringement, harassment, or illegal activity.</li>
+        <li>Do not attempt to reverse engineer or circumvent security measures.</li>
+      </ul>
+
+      <h3>User Accounts</h3>
+      <p>You are responsible for safeguarding your account credentials and for all activity under your account.</p>
+
+      <h3>Content</h3>
+      <p>You retain rights to your own content. You grant us a limited right to store and display it as needed to provide the app’s features.</p>
+
+      <h3>Termination</h3>
+      <p>We may suspend or terminate access for violations of these Terms or to protect users and the service.</p>
+
+      <h3>Disclaimers</h3>
+      <p>Chikun is provided “as is” without warranties of any kind. To the fullest extent permitted by law, we disclaim implied warranties of merchantability, fitness for a particular purpose, and non‑infringement.</p>
+
+      <h3>Limitation of Liability</h3>
+      <p>To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, profits, or revenues, arising from or related to your use of the app.</p>
+
+      <h3>Changes</h3>
+      <p>We may modify these Terms from time to time. Continued use of the app signifies acceptance of the updated Terms.</p>
+
+      <h3>Contact</h3>
+      <p>Questions about these Terms? Email <a href="mailto:office@legendaryhustlers.com">office@legendaryhustlers.com</a>.</p>
+    </section>
+
+    <section id="deletion" aria-labelledby="deletion-heading">
+      <h2 id="deletion-heading">Data Deletion</h2>
+      <p>You can request deletion of your Chikun account and associated personal data by emailing us using the template below. We will verify your request and delete your account within a reasonable timeframe, subject to legal obligations.</p>
+      <ul>
+        <li>To: <a href="mailto:office@legendaryhustlers.com?subject=Chikun%20-%20Data%20Deletion%20Request">office@legendaryhustlers.com</a></li>
+        <li>Subject: <span class="mono">Chikun - Data Deletion Request</span></li>
+        <li>Body:
+          <ul>
+            <li>Your app account email</li>
+            <li>Optional: Your user ID (UID) if known</li>
+            <li>A statement confirming that you want your account and data deleted</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>© <span id="year"></span> Chikun. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Update year and last-updated if desired
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
